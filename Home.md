@@ -7,15 +7,6 @@ APRS (Automatic Packet Reporting System) is in widespread use throughout radio a
 
 APRS modems like the Byonics TinyTrak4 enable you to transmit your position easily. But it does also decode the received beacons of other stations. This application will connect between the modem and the navigation system and shows the received stations position. Furthermore it enables you to send APRS messages via your navigation system. Messaging could also be done with a keyboard and a small display attached to the modem but it doesn´t feature message storage and uses too much room in the car in my opinion. 
 
-## Key features
-* utilize the APRS messaging features from your navigation system
-* see the position of received stations as POI - thus you can view and navigate them
-
-## Planned features
-* control digipeater features of the TT4
-* when connected to the internet act as a igate
-* when connected to the internet show stations other than HF e.g. APRS via mobile phone
-
 ## Supported hardware
 * Byonics TinyTrak4
 * Navigation systems with Garmin FMI support
