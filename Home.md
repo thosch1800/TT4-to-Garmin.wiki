@@ -1,4 +1,4 @@
-# THIS PROJECT IS ALPHA
+# THIS PROJECT IS STILL ALPHA
 At the moment there is no version to try out things in a comfortable way.
 I think I will have a running (beta) version ready within this year.
 
