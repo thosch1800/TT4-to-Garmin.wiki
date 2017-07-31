@@ -3,6 +3,6 @@
 * see the position of received stations as POI - thus you can view and navigate them
 
 ## Future features / planned features
-* control digipeater features of the TT4
+* control digipeater settings of the TinyTrak4
 * when connected to the internet act as a igate
 * when connected to the internet show stations other than HF e.g. APRS via mobile phone
