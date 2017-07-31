@@ -13,7 +13,7 @@ Byonics TinyTrak4
 Garmin navigation systems with FMI support
 
 ## Tested hardware
-Byonics TinyTrak4
-Garmin nüvi 205
-Garmin Drive Assist 60
+* Byonics TinyTrak4
+* Garmin nüvi 205
+* Garmin Drive Assist 60
 
