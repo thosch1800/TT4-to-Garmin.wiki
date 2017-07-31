@@ -1,6 +1,3 @@
-# THIS PROJECT IS STILL ALPHA
-At the moment there is no way to try out things in a comfortable way. I think I will have a running (beta) version ready within this year. If you want to try anyway have a look at the AppUI console program.
-
 # Welcome to the TT4-to-Garmin wiki!
 This project is an attempt to connect APRS hardware to a Garmin navigation system.
 APRS (Automatic Packet Reporting System) is in widespread use throughout radio amateurs. 
