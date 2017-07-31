@@ -1,1 +1,1 @@
-Thomas Schardt, DL1TSC
+(c) 2017 Thomas Schardt
