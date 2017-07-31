@@ -1,8 +1,8 @@
+# PLEASE NOTE THAT THIS PROJECT IS STILL ALPHA - NOTHING WILL WORK AT THE MOMENT!
+
 # Welcome to the TT4-to-Garmin wiki!
 
 This project is an attempt to connect APRS hardware to a Garmin navigation system.
-
-**PLEASE NOTE THAT THIS PROJECT IS STILL ALPHA - NOTHING WILL WORK AT THE MOMENT!**
 
 ## Key features
 Thus you should be able to use the APRS messaging features from your navigation system.
