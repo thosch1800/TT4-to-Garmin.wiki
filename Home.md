@@ -1,6 +1,5 @@
 # THIS PROJECT IS STILL ALPHA
-At the moment there is no version to try out things in a comfortable way.
-I think I will have a running (beta) version ready within this year.
+At the moment there is no way to try out things in a comfortable way. I think I will have a running (beta) version ready within this year. If you want to try anyway have a look at the AppUI console program.
 
 # Welcome to the TT4-to-Garmin wiki!
 This project is an attempt to connect APRS hardware to a Garmin navigation system.
@@ -18,8 +17,8 @@ APRS modems like the Byonics TinyTrak4 enable you to transmit your position easi
 * when connected to the internet show stations other than HF e.g. APRS via mobile phone
 
 ## Supported hardware
-Byonics TinyTrak4
-Garmin navigation systems with FMI support
+* Byonics TinyTrak4
+* Navigation systems with Garmin FMI support
 
 ## Not supported hardware
 * Garmin nüvi 300 series
