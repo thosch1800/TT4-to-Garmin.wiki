@@ -9,4 +9,4 @@ Also the TinyTrak4 enables you to send APRS messages via your navigation system.
 
 [APRS (Wikipedia)](https://de.wikipedia.org/wiki/Automatic_Packet_Reporting_System)   
 [Byonics TinyTrak4](https://www.byonics.com/tinytrak4/)   
-[Garmin](https://www.garmin.com)    
+[Garmin FMI](https://developer.garmin.com/fleet-management/)    
