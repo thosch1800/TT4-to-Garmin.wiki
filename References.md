@@ -1,3 +1,7 @@
 ## References
+[APRS (Wikipedia)](https://de.wikipedia.org/wiki/Automatic_Packet_Reporting_System)   
 
-## Useful information during development
+[Byonics TinyTrak4](https://www.byonics.com/tinytrak4/)   
+
+[Garmin FMI - Fleet Management Interface](https://developer.garmin.com/fleet-management/)    
+
