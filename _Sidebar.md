@@ -10,6 +10,6 @@
 <ul>
   <li><a href="https://de.wikipedia.org/wiki/Automatic_Packet_Reporting_System">APRS - Wikipedia</a></li>
   <li><a href="https://www.byonics.com/tinytrak4/">Byonics TinyTrak4</a></li>
-  <li><a href="https://developer.garmin.com/fleet-management/">Garmin Fleet Management Interface</a></li>
+  <li><a href="https://developer.garmin.com/fleet-management/">Garmin FMI</a></li>
   <li><a href="http://aprs.gids.nl/nmea/">NMEA format description</a></li>
 </ul>
