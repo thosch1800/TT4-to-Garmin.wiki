@@ -4,6 +4,7 @@
   <li><a href="https://github.com/thosch1800/TT4-to-Garmin/wiki/Features">Features</a></li>
   <li><a href="https://github.com/thosch1800/TT4-to-Garmin/wiki/Hardware">Hardware</a></li>
   <li><a href="https://github.com/thosch1800/TT4-to-Garmin/wiki/Release">Release</a></li>
+  <li><a href="https://github.com/thosch1800/TT4-to-Garmin/wiki/Project-overview">Project overview</a></li>
 </ul>
 
 <h3>References</h3>
