@@ -13,4 +13,5 @@
   <li><a href="https://www.byonics.com/tinytrak4/">Byonics TinyTrak4</a></li>
   <li><a href="https://developer.garmin.com/fleet-management/">Garmin FMI</a></li>
   <li><a href="http://aprs.gids.nl/nmea/">NMEA format description</a></li>
+  <li><a href="https://www.google.de/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=0ahUKEwiZj6bo87fVAhWJXRQKHXZqDTUQFggtMAA&url=http%3A%2F%2Fwww.aprs.org%2Fdoc%2FAPRS101.PDF&usg=AFQjCNE8bnKB86eQrLnH75eDRuseRabw0w">APRS101 protocol</a></li>
 </ul>
