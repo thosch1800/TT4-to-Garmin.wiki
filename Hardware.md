@@ -6,5 +6,5 @@ At the moment it is not clear on which hardware this software will run on - but 
 
 ## Tested hardware
 * Byonics TinyTrak4 (ready built, latest firmware)
-* Garmin nüvi 205
-* Garmin Drive Assist 60
+* Garmin Drive Assist 60 
+* Garmin nüvi 205 (no full support in version 1.0)
